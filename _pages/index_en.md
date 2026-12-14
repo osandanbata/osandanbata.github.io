@@ -68,7 +68,9 @@ Self-funded visits are also welcome. For more details, please see the [ERI inter
 
 ### submitted papers.
 
-[-] Okuwaki, R., Fan, W., Sandanbata, O., Roman, D. C., & Fialko, Y. (under review). The explosive engine of the 2022 Hunga submarine eruption. [https://eartharxiv.org/repository/view/14897/](https://eartharxiv.org/repository/view/14897/)
+<!-- [-] Okuwaki, R., Fan, W., Sandanbata, O., Roman, D. C., & Fialko, Y. (under review). The explosive engine of the 2022 Hunga submarine eruption. [https://eartharxiv.org/repository/view/14897/](https://eartharxiv.org/repository/view/14897/) -->
+
+[-] Sandanbata, O., Suetsugu, D., Ichihara, M., Smith, R., Damlamian, H., Vaiomounga, R., Tuifua, T. F. S., Nakata, K., Goto, K., & Kula, T. (submitted). A seamless topo-bathymetric DEM for tsunami simulations from Hunga Tonga–Hunga Haʻapai to Tongatapu, Tonga.
 
 ### peer-reviewed papers.
 
